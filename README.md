@@ -13,9 +13,9 @@ I connect perception and mapping with motion planning and control, mostly in the
 
 ### What I work on
 
-- **Perception & mapping** — RGB-D sensing, visual SLAM, and RTAB-Map.
 - **Planning & navigation** — occupancy maps, Voronoi roadmaps, and Nav2.
 - **Motion control** — model predictive control, obstacle constraints, and trajectory tracking.
+- **Perception & mapping** — RGB-D sensing, visual SLAM, and RTAB-Map.
 <!-- 
 ### Featured projects
 
